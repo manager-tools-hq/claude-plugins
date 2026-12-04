@@ -8,7 +8,7 @@ Official [Manager Tools](https://www.manager-tools.com) plugins for Claude: clau
 
 ## Add this marketplace
 
-**claude.ai and the Claude apps:** go to **Customize > Plugins > Add > Add marketplace** and enter `manager-tools-hq/claude-plugins`. Then add a plugin from the list and connect it from its **Connectors** tab. Turn on **Sync automatically** for the marketplace: without it you only get new versions when you select **Check for updates**.
+**claude.ai and the Claude apps:** go to **Customize > Plugins > Add > Add marketplace**, choose **Add from a repository**, and enter `manager-tools-hq/claude-plugins`. Then add a plugin from the list and connect it from its **Connectors** tab. The plugin's README has the full steps. Turn on **Sync automatically** for the marketplace: without it you only get new versions when you select **Check for updates**.
 
 **Claude Code:**
 

@@ -8,13 +8,25 @@ Bring Manager Tools guidance into Claude. Ask management and career questions an
 
 ## Install
 
-**claude.ai, the Claude desktop app and mobile**
+**claude.ai in a browser and the Claude desktop app**
 
-1. Go to **Customize > Plugins > Add > Add marketplace** and enter `manager-tools-hq/claude-plugins`.
-2. Add the **manager-tools** plugin.
-3. Open the plugin's **Connectors** tab, click **Connect** next to `manager-tools`, and sign in with your Manager Tools account.
-4. Open the `manager-tools-hq/claude-plugins` marketplace and turn on **Sync automatically**. Without it you only get new versions when you select **Check for updates**.
-5. Start a new chat.
+The steps are the same in both. It takes about five minutes, and you'll need your Manager Tools website login.
+
+1. **Add the marketplace.** Go to **Customize > Plugins**, click **Add > Add marketplace**, choose **Add from a repository**, and enter `manager-tools-hq/claude-plugins`.
+2. **Turn on updates.** Open the `manager-tools-hq/claude-plugins` marketplace and turn on **Sync automatically**. Manager Tools can't push new versions to you. Without this you only get them when you select **Check for updates**.
+3. **Add the plugin.** Find **manager-tools** in the marketplace's list and add it. Claude warns that the plugin "includes components that run code." That code is a small check used only in Claude Code: it looks for "Ask MT" at the start of your message and sends nothing anywhere. Click **Continue**.
+4. **Connect your Manager Tools account.**
+   - Open the plugin's **Connectors** tab and click **Connect** next to `manager-tools`.
+   - A connector settings screen may open, with Authentication and OAuth client options. Leave the settings as they are and confirm.
+   - A page on manager-tools.com opens. Sign in with your usual Manager Tools login.
+   - The first time you sign in, we ask you to confirm that model training is turned off in your Claude account. You can check this in Claude under **Settings > Privacy**.
+5. **Let it look things up without asking.** Go to **Customize > Connectors > manager-tools** and set **Read-only tools** to **Always allow**. If you skip this, Claude asks your permission every time it looks something up.
+6. **Start a new chat.** Chats that were already open won't see the plugin.
+
+**If something isn't working**
+
+- If Claude says Manager Tools isn't connected, repeat step 4 and then start a new chat.
+- If the manager-tools.com sign-in rejects you, contact Manager Tools.
 
 **Claude Code**
 
